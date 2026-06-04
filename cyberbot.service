@@ -1,0 +1,14 @@
+[Unit]
+Description=Cyber Security Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=kamronbek
+WorkingDirectory=/home/kamronbek/Desktop/telegram bot web
+ExecStart=/usr/bin/python3 /home/kamronbek/Desktop/telegram\ bot\ web/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
